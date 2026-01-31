@@ -618,7 +618,7 @@ export default function App() {
              {preview.map((rel: any, i: number) => (
                <div key={i} className="flex items-center text-xs justify-between bg-slate-50 p-2 rounded">
                   <span className="font-bold">{rel.sourceName}</span>
-                  <span className="px-2 text-slate-400">-- {rel.label} --></span>
+                  <span className="px-2 text-slate-400">-- {rel.label} {'-->'}</span>
                   <span className="font-bold">{rel.targetName}</span>
                </div>
              ))}
