@@ -1,0 +1,5 @@
+{
+  "name": "WorldWeaver (世界编织者)",
+  "description": "一个极简主义的AI辅助世界构建工具。帮助小说作者管理角色卡、生成人物关系网以及梳理剧情脉络。支持数据本地保存与导入导出。",
+  "requestFramePermissions": []
+}
